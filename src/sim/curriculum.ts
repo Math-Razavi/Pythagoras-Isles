@@ -84,11 +84,11 @@ const FOUNDATION_STAGES: StageSpec[] = [
     mode: 'square-tiling',
     islandFrom: 0,
     islandTo: 1,
-    title: { fa: 'گذرگاه نخست (۳، ۴، ۵)', en: 'First Crossing (3, 4, 5)' },
+    title: { fa: 'گذرگاه نخست (ساق‌های ۳ و ۴)', en: 'First Crossing (Legs 3 and 4)' },
     lessonTitle: { fa: 'فصل ۱ · شهودِ مربع‌های فیثاغورس', en: 'Ch. 1 · Area of Squares Intuition' },
     prompt: {
-      fa: 'دو اسکله با زاویهٔ ۹۰ درجه در کنار هم‌اند. مربعِ ۳×۳ (۹ کاشی) و مربعِ ۴×۴ (۱۶ کاشی) را روی ساق‌ها پر کن تا ببینی مجموع مساحت آن‌ها دقیقاً یک مربعِ ۵×۵ (۲۵ کاشی) روی وتر می‌سازد!',
-      en: 'Two piers meet at 90°. Tile the 3×3 (9) and 4×4 (16) squares on the legs to watch their areas combine into a 5×5 (25) square across the diagonal!',
+      fa: 'دو ساق مثلث قائم‌الزاویه ۳ و ۴ واحدند. دکمهٔ مربع هر ساق را بزن تا توان دوم آن نمایش داده شود. سپس مجموع مساحت دو مربع را پیدا کن و طول پل روی وتر را حساب کن.',
+      en: 'The right triangle has legs of 3 and 4 units. Press each leg’s square button to reveal its squared value. Then add the square areas and find the bridge length across the hypotenuse.',
     },
     formulaHint: [
       { fa: 'مساحت مربع روی ضلع اول = ۳ × ۳ = ۹ و روی ضلع دوم = ۴ × ۴ = ۱۶.', en: 'Square on leg a = 3×3 = 9; square on leg b = 4×4 = 16.' },
@@ -108,11 +108,11 @@ const FOUNDATION_STAGES: StageSpec[] = [
     mode: 'square-tiling',
     islandFrom: 1,
     islandTo: 2,
-    title: { fa: 'تنگهٔ هم‌نسبت (۶، ۸، ۱۰)', en: 'Twin Causeway (6, 8, 10)' },
+    title: { fa: 'تنگهٔ هم‌نسبت (ساق‌های ۶ و ۸)', en: 'Twin Causeway (Legs 6 and 8)' },
     lessonTitle: { fa: 'فصل ۱ · دو برابر شدن مثلث ۳-۴-۵', en: 'Ch. 1 · Scaling the 3-4-5 Triple' },
     prompt: {
-      fa: 'اگر طول هر دو ضلع قائمه را دو برابر کنیم (۶ و ۸)، مساحت مربع‌ها ۳۶ و ۶۴ می‌شود. مربع‌ها را بچین و طول وتر جدید را پیدا کن.',
-      en: 'Doubling both legs gives 6 and 8, with square areas 36 and 64. Fill the leg squares and find the new bridge length.',
+      fa: 'این بار طول ساق‌ها ۶ و ۸ واحد است. با دکمه‌ها هر ساق را مربع کن و از مجموع مساحت‌ها طول وتر جدید را پیدا کن.',
+      en: 'The legs now measure 6 and 8 units. Use the buttons to square each leg, then use their combined areas to find the new hypotenuse.',
     },
     formulaHint: [
       { fa: '۶² = ۳۶ و ۸² = ۶۴ است.', en: '6² = 36 and 8² = 64.' },
@@ -132,7 +132,7 @@ const FOUNDATION_STAGES: StageSpec[] = [
     mode: 'square-tiling',
     islandFrom: 2,
     islandTo: 3,
-    title: { fa: 'آب‌سنگ مرجانی (۵، ۱۲، ۱۳)', en: 'Reef Terrace (5, 12, 13)' },
+    title: { fa: 'آب‌سنگ مرجانی (ساق‌های ۵ و ۱۲)', en: 'Reef Terrace (Legs 5 and 12)' },
     lessonTitle: { fa: 'فصل ۱ · کشف رابطهٔ کلی a² + b² = c²', en: 'Ch. 1 · Generalizing a² + b² = c²' },
     prompt: {
       fa: 'یک مثلث کشیده‌تر با ساق‌های ۵ و ۱۲! کاشی‌های ۵² و ۱۲² را فعال کن تا مربعِ وتر کامل شود و طول پل را وارد کن.',

@@ -22,6 +22,18 @@ const url = `http://127.0.0.1:${server.address().port}`;
 const channel = process.env.BROWSER_CHANNEL ?? (process.platform === 'win32' && existsSync('C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe') ? 'msedge' : undefined);
 const browser = await chromium.launch({ headless: true, ...(channel ? { channel } : {}) });
 const context = await browser.newContext({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' });
+await context.addInitScript(() => {
+  const clear = CanvasRenderingContext2D.prototype.clearRect;
+  const text = CanvasRenderingContext2D.prototype.fillText;
+  CanvasRenderingContext2D.prototype.clearRect = function (...args) {
+    if (this.canvas.id === 'workbench-diagram') window.__diagramLabels = [];
+    return clear.apply(this, args);
+  };
+  CanvasRenderingContext2D.prototype.fillText = function (label, ...args) {
+    if (this.canvas.id === 'workbench-diagram') window.__diagramLabels.push(label);
+    return text.call(this, label, ...args);
+  };
+});
 const page = await context.newPage();
 const errors = [];
 page.on('pageerror', error => errors.push(error.message));
@@ -30,6 +42,13 @@ const evidence = [];
 const check = (name, detail) => { evidence.push({ name, detail }); console.log(`PASS: ${name}: ${detail}`); };
 const ready = async () => { await page.waitForFunction(() => window.__game?.ready || window.__game?.error); const error = await page.evaluate(() => window.__game?.error); assert(!error, error); await page.evaluate(() => document.fonts.ready); };
 const state = () => page.evaluate(() => window.__game.state());
+const squareLabels = async expected => {
+  await page.waitForFunction(labels => labels.every(label => window.__diagramLabels?.includes(label)), expected);
+  const diagram = await page.evaluate(() => window.__diagramLabels);
+  for (const label of expected) assert(diagram.includes(label), `Diagram must show ${label}.`);
+  const values = await page.locator('.workbench-controls .known-values').innerText();
+  for (const label of expected) assert(values.includes(label), `Accessible measurements must show ${label}.`);
+};
 
 try {
   await page.goto(`${url}/?sound=0`); await ready();
@@ -56,10 +75,17 @@ try {
   check('Pause input reset', 'Holding movement, clicking Pause or Journal, releasing the key and resuming leaves the character still.');
 
   await page.locator('[data-act=interact]').click();
+  await squareLabels(['a = 3', 'b = 4', 'c = ?']);
+  assert(!(await page.locator('[data-fill=a]').innerText()).includes('9'));
+  assert(!(await page.locator('[data-fill=b]').innerText()).includes('16'));
+  await page.screenshot({ path: resolve(shots, 'desktop-lengths.png') });
   await page.locator('[data-act=submit]').click();
   assert.equal((await state()).sim.lastFeedback.code, 'TILES_INCOMPLETE');
   await page.locator('[data-fill=a]').focus(); await page.keyboard.press('Enter');
+  await squareLabels(['a² = 9', 'b = 4', 'c = ?']);
   await page.locator('[data-fill=b]').click();
+  await squareLabels(['a² = 9', 'b² = 16', 'c² = 25']);
+  check('Progressive squaring', 'Lengths 3 and 4 shown first; Enter reveals only 3² = 9; the second button reveals 4² = 16 and c² = 25 in both diagram and accessible text.');
   await page.locator('[data-answer=value]').fill('۵'); await page.keyboard.press('Enter');
   assert.equal((await state()).sim.lastFeedback.ok, true);
   await page.screenshot({ path: resolve(shots, 'desktop-workbench.png') });
@@ -105,7 +131,15 @@ try {
   for (const stage of stages) {
     await page.evaluate(index => window.__game.openStage(index), stage.index);
     if (stage.mode === 'square-tiling') {
-      await page.locator('[data-fill=a]').click(); await page.locator('[data-fill=b]').click();
+      const values = await page.locator('.workbench-controls .known-values').innerText();
+      const a = Number(values.match(/a = (\d+)/)[1]), b = Number(values.match(/b = (\d+)/)[1]);
+      await squareLabels([`a = ${a}`, `b = ${b}`, 'c = ?']);
+      await page.locator('[data-fill=b]').click();
+      await squareLabels([`a = ${a}`, `b² = ${b * b}`, 'c = ?']);
+      await page.locator('[data-fill=b]').click();
+      await squareLabels([`a = ${a}`, `b² = ${b * b}`, 'c = ?']);
+      await page.locator('[data-fill=a]').click();
+      await squareLabels([`a² = ${a * a}`, `b² = ${b * b}`, `c² = ${a * a + b * b}`]);
       await page.locator('[data-answer=value]').fill(String(stage.answer));
     } else if (stage.mode === 'radical-tuner') {
       await page.locator(`[data-bounds="${Math.floor(stage.answer)}"]`).click();
@@ -123,6 +157,10 @@ try {
   assert.equal((await state()).sim.solvedStages.filter(Boolean).length, 24);
   assert.equal((await state()).sim.victory, false);
   check('All 24 workbenches', 'All five challenge types accept correct answers; root sliders retain keyboard focus; solving lessons alone does not skip the wardens.');
+  await page.evaluate(() => window.__game.openStage(0));
+  await squareLabels(['a = 3', 'b = 4', 'c = ?']);
+  await page.locator('[data-act=close]').click();
+  check('Squaring order and reset', 'All six square lessons reveal each leg independently, support b first, keep repeated clicks stable, and reset measurements when reopened.');
   await page.locator('[data-act=journal]').click();
   await page.locator('[data-upgrade=power]').click();
   assert.equal((await state()).sim.player.upgrades.power, 1);
@@ -171,6 +209,9 @@ try {
     assert(controls.every(r => r.left >= 0 && r.right <= width && r.bottom <= height && r.top >= 0));
     if (width === 390 || width === 912) await page.screenshot({ path: resolve(shots, width === 390 ? 'mobile-game.png' : 'user-912-game.png') });
     await page.locator('[data-act=interact]').click();
+    await squareLabels(['a = 3', 'b = 4', 'c = ?']);
+    await page.locator('[data-fill=a]').click(); await page.locator('[data-fill=b]').click();
+    await squareLabels(['a² = 9', 'b² = 16', 'c² = 25']);
     await page.locator('[data-act=submit]').scrollIntoViewIfNeeded();
     assert(await page.locator('[data-act=submit]').isVisible());
     if (width === 390) await page.screenshot({ path: resolve(shots, 'mobile-workbench.png') });

@@ -195,7 +195,10 @@ export class HudController {
     const numeric = (name: string, label: string, value: string) => `<label class="number-field" for="answer-${name}">${label}</label><input id="answer-${name}" class="answer-input" type="text" inputmode="decimal" autocomplete="off" data-answer="${name}" data-focus="answer-${name}" value="${value}" placeholder="?" dir="ltr">`;
     let controls = '';
     if (spec.mode === 'square-tiling') {
-      controls = `<div class="tile-controls"><button class="button ${this.tiledA ? 'complete' : ''}" data-fill="a" data-focus="fill-a">${this.t('مربعِ ساق', 'Leg square')} a² <b>${this.tiledA}/${spec.a! ** 2}</b></button><button class="button ${this.tiledB ? 'complete' : ''}" data-fill="b" data-focus="fill-b">${this.t('مربعِ ساق', 'Leg square')} b² <b>${this.tiledB}/${spec.b! ** 2}</b></button></div>${numeric('value', this.t('طول پل c چقدر است؟', 'What is the bridge length c?'), this.value)}`;
+      controls = `<div class="known-values" dir="ltr" role="status">${this.squareLabels(spec).map(label => `<bdi>${label}</bdi>`).join(' &nbsp; ')}</div><div class="tile-controls">${(['a', 'b'] as const).map(side => {
+        const filled = side === 'a' ? this.tiledA : this.tiledB;
+        return `<button class="button ${filled ? 'complete' : ''}" data-fill="${side}" data-focus="fill-${side}" aria-pressed="${!!filled}">${this.t('مربعِ ساق', 'Leg square')} ${side}² <b><bdi>${filled ? `${spec[side]}² = ${filled}` : `${side} = ${spec[side]}`}</bdi></b></button>`;
+      }).join('')}</div>${numeric('value', this.t('طول پل c چقدر است؟', 'What is the bridge length c?'), this.value)}`;
     } else if (spec.mode === 'radical-tuner') {
       const lower = Math.max(0, Math.floor(spec.targetValue) - 2);
       controls = `<h3>${this.t('اول بازه را پیدا کن', 'First, bracket the root')}</h3><div class="bound-choices">${Array.from({ length: 5 }, (_, i) => lower + i).map(lo => `<button class="button ${this.lo === lo ? 'complete' : ''}" data-bounds="${lo}" data-focus="bounds-${lo}"><bdi>${lo} &lt; √${spec.radicand} &lt; ${lo + 1}</bdi></button>`).join('')}</div><label class="tuner-label" for="root-tuner">${this.t('طول پل را تنظیم کن', 'Tune the bridge length')} <b data-live="tuner">${this.tuner.toFixed(2)}</b></label><input id="root-tuner" type="range" min="${this.lo}" max="${this.hi}" step="0.01" value="${this.tuner}" data-tuner data-focus="tuner"><p class="tuner-equation" dir="ltr" data-live="tuner-square"></p>`;
@@ -206,6 +209,14 @@ export class HudController {
     } else controls = `<div class="known-values" dir="ltr">a = ${spec.a ?? '?'} &nbsp; b = ${spec.b ?? '?'} &nbsp; c = ${spec.c ?? '?'}</div>${numeric('value', this.t('طول ضلع مجهول', 'The missing side length'), this.value)}`;
     const feedback = snap.lastFeedback;
     return this.dialog(spec.title[this.lang], `<p class="workbench-subtitle">${spec.lessonTitle[this.lang]} · ${this.t('نبرد متوقف است', 'Combat is paused')}</p><div class="workbench-grid"><section><canvas id="workbench-diagram" width="440" height="300" aria-label="${this.t('نمودار مثلث و اندازه‌ها', 'Triangle and measurements')}"></canvas><p class="lesson-prompt">${spec.prompt[this.lang]}</p></section><section class="workbench-controls">${controls}<div class="hint-list">${spec.formulaHint.slice(0, this.hint).map(h => `<p>${h[this.lang]}</p>`).join('')}</div>${feedback ? `<p class="feedback ${feedback.ok ? 'correct' : 'incorrect'}" role="status">${feedback.message[this.lang]}</p>` : ''}<div class="workbench-actions"><button class="button quiet" data-act="hint" data-focus="hint" ${this.hint >= spec.formulaHint.length ? 'disabled' : ''}>${this.t('راهنما', 'Hint')} ${this.hint}/${spec.formulaHint.length}</button><button class="button primary" data-act="${feedback?.ok ? 'cross' : 'submit'}" data-focus="submit">${feedback?.ok ? this.t('عبور از پل', 'Cross the bridge') : this.t('آزمایش و ساخت', 'Test & build')}</button></div></section></div>`, 'workbench-dialog');
+  }
+
+  private squareLabels(spec: StageSpec): string[] {
+    return [
+      this.tiledA ? `a² = ${this.tiledA}` : `a = ${spec.a}`,
+      this.tiledB ? `b² = ${this.tiledB}` : `b = ${spec.b}`,
+      this.tiledA && this.tiledB ? `c² = ${this.tiledA + this.tiledB}` : 'c = ?',
+    ];
   }
 
   private bind(snap: SimSnapshot, spec: StageSpec | null): void {
@@ -340,7 +351,12 @@ export class HudController {
       tile(0, 0, c, this.tiledA + this.tiledB, '#99bee4'); ctx.restore();
       const cxB = Math.round(ox - by / 2);
       const cxA = Math.round(Math.max(ox + ax / 2, cxB + 86));
-      ctx.fillStyle = '#f1c77a'; ctx.fillText(`b² = ${b * b}`, cxB, 257); ctx.fillStyle = '#6cddc1'; ctx.fillText(`a² = ${a * a}`, cxA, 257); ctx.fillStyle = '#d4e5f1'; ctx.fillText(`c² = ${this.tiledA + this.tiledB}`, 340, 257);
+      // Keep side lengths on the triangle as areas are revealed below it.
+      ctx.fillStyle = '#6cddc1'; ctx.fillText(`a = ${a}`, ox + ax / 2, oy - 10);
+      ctx.fillStyle = '#f1c77a'; ctx.textAlign = 'left'; ctx.fillText(`b = ${b}`, ox + 10, oy - by / 2);
+      ctx.textAlign = 'center';
+      const [labelA, labelB, labelC] = this.squareLabels(spec);
+      ctx.fillStyle = '#f1c77a'; ctx.fillText(labelB, cxB, 257); ctx.fillStyle = '#6cddc1'; ctx.fillText(labelA, cxA, 257); ctx.fillStyle = '#d4e5f1'; ctx.fillText(labelC, 340, 257);
       return;
     }
     if (spec.mode === 'beacon-3d') {
