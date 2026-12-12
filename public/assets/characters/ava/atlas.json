@@ -1,0 +1,183 @@
+{
+  "frames": {
+    "ava_idle_S": {
+      "x": 2,
+      "y": 2,
+      "w": 31,
+      "h": 48,
+      "ax": 14,
+      "ay": 47
+    },
+    "ava_idle_SE": {
+      "x": 35,
+      "y": 2,
+      "w": 31,
+      "h": 48,
+      "ax": 13,
+      "ay": 47
+    },
+    "ava_idle_E": {
+      "x": 68,
+      "y": 2,
+      "w": 29,
+      "h": 48,
+      "ax": 12,
+      "ay": 47
+    },
+    "ava_idle_NE": {
+      "x": 99,
+      "y": 2,
+      "w": 31,
+      "h": 48,
+      "ax": 13,
+      "ay": 47
+    },
+    "ava_idle_N": {
+      "x": 132,
+      "y": 2,
+      "w": 30,
+      "h": 48,
+      "ax": 13,
+      "ay": 47
+    },
+    "ava_walk0_S": {
+      "x": 164,
+      "y": 2,
+      "w": 30,
+      "h": 48,
+      "ax": 14,
+      "ay": 47
+    },
+    "ava_walk0_SE": {
+      "x": 196,
+      "y": 2,
+      "w": 33,
+      "h": 48,
+      "ax": 15,
+      "ay": 47
+    },
+    "ava_walk0_E": {
+      "x": 231,
+      "y": 2,
+      "w": 32,
+      "h": 48,
+      "ax": 14,
+      "ay": 47
+    },
+    "ava_walk0_NE": {
+      "x": 265,
+      "y": 2,
+      "w": 33,
+      "h": 48,
+      "ax": 15,
+      "ay": 47
+    },
+    "ava_walk0_N": {
+      "x": 300,
+      "y": 2,
+      "w": 29,
+      "h": 48,
+      "ax": 13,
+      "ay": 47
+    },
+    "ava_walk1_S": {
+      "x": 331,
+      "y": 2,
+      "w": 29,
+      "h": 48,
+      "ax": 13,
+      "ay": 47
+    },
+    "ava_walk1_SE": {
+      "x": 362,
+      "y": 2,
+      "w": 32,
+      "h": 48,
+      "ax": 14,
+      "ay": 47
+    },
+    "ava_walk1_E": {
+      "x": 396,
+      "y": 2,
+      "w": 31,
+      "h": 48,
+      "ax": 13,
+      "ay": 47
+    },
+    "ava_walk1_NE": {
+      "x": 429,
+      "y": 2,
+      "w": 32,
+      "h": 48,
+      "ax": 14,
+      "ay": 47
+    },
+    "ava_walk1_N": {
+      "x": 463,
+      "y": 2,
+      "w": 28,
+      "h": 48,
+      "ax": 12,
+      "ay": 47
+    }
+  },
+  "animations": {
+    "idle": {
+      "fps": 4,
+      "loop": true,
+      "dirs": {
+        "S": [
+          "ava_idle_S"
+        ],
+        "SE": [
+          "ava_idle_SE"
+        ],
+        "E": [
+          "ava_idle_E"
+        ],
+        "NE": [
+          "ava_idle_NE"
+        ],
+        "N": [
+          "ava_idle_N"
+        ]
+      }
+    },
+    "walk": {
+      "fps": 8,
+      "loop": true,
+      "dirs": {
+        "S": [
+          "ava_walk0_S",
+          "ava_idle_S",
+          "ava_walk1_S",
+          "ava_idle_S"
+        ],
+        "SE": [
+          "ava_walk0_SE",
+          "ava_idle_SE",
+          "ava_walk1_SE",
+          "ava_idle_SE"
+        ],
+        "E": [
+          "ava_walk0_E",
+          "ava_idle_E",
+          "ava_walk1_E",
+          "ava_idle_E"
+        ],
+        "NE": [
+          "ava_walk0_NE",
+          "ava_idle_NE",
+          "ava_walk1_NE",
+          "ava_idle_NE"
+        ],
+        "N": [
+          "ava_walk0_N",
+          "ava_idle_N",
+          "ava_walk1_N",
+          "ava_idle_N"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fa">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Pythagoras Isles | مجمع‌الجزایر فیثاغورس</title>
+    <meta name="description" content="A bilingual (FA/EN) pixel-art engineering adventure teaching the Pythagorean theorem and square roots step by step." />
+    <meta name="theme-color" content="#07111b" />
+    <link rel="icon" type="image/png" href="./favicon.png" />
+    <style>
+      html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #07111b; }
+      body { font-family: Tahoma, "Segoe UI", system-ui, sans-serif; }
+      #stage { position: fixed; inset: 0; overflow: hidden; }
+      #game { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+      #hud { position: absolute; inset: 0; pointer-events: none; }
+      #debug { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; display: none; }
+    </style>
+  </head>
+  <body>
+    <div id="stage">
+      <canvas id="game" tabindex="0" aria-label="دنیای بازی؛ حرکت با WASD، پالس با Q، جاخالی با Shift و تعامل با E"></canvas>
+      <div id="hud"><p role="status" style="position:absolute;inset:40% 0;text-align:center;color:#f1c77a;font-family:Tahoma;">در حال آماده‌سازی جزیره‌ها…</p></div>
+      <canvas id="debug"></canvas>
+    </div>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

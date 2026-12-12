@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T00:00:00Z",
+  "title": "Design System: Pythagoras Isles",
+  "extensions": {
+    "colorMeta": {
+      "shell": { "role": "neutral", "displayName": "Loading ocean", "tonalRamp": ["oklch(15% 0.025 250)", "oklch(26% 0.025 250)", "oklch(38% 0.025 250)", "oklch(49% 0.025 250)", "oklch(61% 0.025 250)", "oklch(72% 0.025 250)", "oklch(84% 0.025 250)", "oklch(95% 0.025 250)"] },
+      "ocean": { "role": "neutral", "displayName": "Deep ocean", "tonalRamp": ["oklch(15% 0.026 245)", "oklch(26% 0.026 245)", "oklch(38% 0.026 245)", "oklch(49% 0.026 245)", "oklch(61% 0.026 245)", "oklch(72% 0.026 245)", "oklch(84% 0.026 245)", "oklch(95% 0.026 245)"] },
+      "panel-deep": { "role": "neutral", "displayName": "Deep panel", "tonalRamp": ["oklch(15% 0.028 235)", "oklch(26% 0.028 235)", "oklch(38% 0.028 235)", "oklch(49% 0.028 235)", "oklch(61% 0.028 235)", "oklch(72% 0.028 235)", "oklch(84% 0.028 235)", "oklch(95% 0.028 235)"] },
+      "hud-surface": { "role": "neutral", "displayName": "Weathered HUD surface", "tonalRamp": ["oklch(15% 0.023 225)", "oklch(26% 0.023 225)", "oklch(38% 0.023 225)", "oklch(49% 0.023 225)", "oklch(61% 0.023 225)", "oklch(72% 0.023 225)", "oklch(84% 0.023 225)", "oklch(95% 0.023 225)"] },
+      "ink": { "role": "neutral", "displayName": "Parchment ink", "tonalRamp": ["oklch(15% 0.028 100)", "oklch(26% 0.028 100)", "oklch(38% 0.028 100)", "oklch(49% 0.028 100)", "oklch(61% 0.028 100)", "oklch(72% 0.028 100)", "oklch(84% 0.028 100)", "oklch(95% 0.028 100)"] },
+      "muted": { "role": "neutral", "displayName": "Muted sea ink", "tonalRamp": ["oklch(15% 0.022 160)", "oklch(26% 0.022 160)", "oklch(38% 0.022 160)", "oklch(49% 0.022 160)", "oklch(61% 0.022 160)", "oklch(72% 0.022 160)", "oklch(84% 0.022 160)", "oklch(95% 0.022 160)"] },
+      "amber": { "role": "primary", "displayName": "Warm amber", "tonalRamp": ["oklch(15% 0.108 82)", "oklch(26% 0.108 82)", "oklch(38% 0.108 82)", "oklch(49% 0.108 82)", "oklch(61% 0.108 82)", "oklch(72% 0.108 82)", "oklch(84% 0.108 82)", "oklch(95% 0.108 82)"] },
+      "teal": { "role": "secondary", "displayName": "Weathered teal", "tonalRamp": ["oklch(15% 0.103 173)", "oklch(26% 0.103 173)", "oklch(38% 0.103 173)", "oklch(49% 0.103 173)", "oklch(61% 0.103 173)", "oklch(72% 0.103 173)", "oklch(84% 0.103 173)", "oklch(95% 0.103 173)"] },
+      "coral": { "role": "tertiary", "displayName": "Coral warning", "tonalRamp": ["oklch(15% 0.11 33)", "oklch(26% 0.11 33)", "oklch(38% 0.11 33)", "oklch(49% 0.11 33)", "oklch(61% 0.11 33)", "oklch(72% 0.11 33)", "oklch(84% 0.11 33)", "oklch(95% 0.11 33)"] },
+      "button": { "role": "neutral", "displayName": "Control teal", "tonalRamp": ["oklch(15% 0.035 215)", "oklch(26% 0.035 215)", "oklch(38% 0.035 215)", "oklch(49% 0.035 215)", "oklch(61% 0.035 215)", "oklch(72% 0.035 215)", "oklch(84% 0.035 215)", "oklch(95% 0.035 215)"] },
+      "button-hover": { "role": "neutral", "displayName": "Raised control teal", "tonalRamp": ["oklch(15% 0.039 195)", "oklch(26% 0.039 195)", "oklch(38% 0.039 195)", "oklch(49% 0.039 195)", "oklch(61% 0.039 195)", "oklch(72% 0.039 195)", "oklch(84% 0.039 195)", "oklch(95% 0.039 195)"] },
+      "action-ink": { "role": "neutral", "displayName": "Action ink", "tonalRamp": ["oklch(15% 0.025 230)", "oklch(26% 0.025 230)", "oklch(38% 0.025 230)", "oklch(49% 0.025 230)", "oklch(61% 0.025 230)", "oklch(72% 0.025 230)", "oklch(84% 0.025 230)", "oklch(95% 0.025 230)"] },
+      "action-hover": { "role": "primary", "displayName": "Lit amber", "tonalRamp": ["oklch(15% 0.099 85)", "oklch(26% 0.099 85)", "oklch(38% 0.099 85)", "oklch(49% 0.099 85)", "oklch(61% 0.099 85)", "oklch(72% 0.099 85)", "oklch(84% 0.099 85)", "oklch(95% 0.099 85)"] },
+      "field": { "role": "neutral", "displayName": "Recessed answer field", "tonalRamp": ["oklch(15% 0.029 240)", "oklch(26% 0.029 240)", "oklch(38% 0.029 240)", "oklch(49% 0.029 240)", "oklch(61% 0.029 240)", "oklch(72% 0.029 240)", "oklch(84% 0.029 240)", "oklch(95% 0.029 240)"] }
+    },
+    "typographyMeta": {
+      "display-fa": { "displayName": "Persian expedition title", "purpose": "Vazirmatn title; responsive overrides are described in DESIGN.md." },
+      "display-en": { "displayName": "English expedition title", "purpose": "Cinzel title with the same size and tracking as the Persian title." },
+      "headline": { "displayName": "Dialog headline", "purpose": "Vazirmatn dialog headings in both languages." },
+      "title-fa": { "displayName": "Persian chapter heading", "purpose": "Vazirmatn chapter title." },
+      "title-en": { "displayName": "English chapter heading", "purpose": "Cinzel chapter title; the second actual use of the engraved face." },
+      "body": { "displayName": "HUD body", "purpose": "Inherited reading style for both UI languages." },
+      "label": { "displayName": "Muted explanation", "purpose": "Secondary explanatory copy; compact labels use contextual sizes." },
+      "answer": { "displayName": "Numeric answer", "purpose": "Left-to-right decimal entry using the same locally hosted body family." }
+    },
+    "shadows": [
+      { "name": "dialog-separation", "value": "0 20px 60px #0008", "purpose": "Separate the protected modal task from the live world." },
+      { "name": "incoming-damage", "value": "inset 0 0 90px rgba(214,63,48,.34)", "purpose": "Temporary screen-edge response to damage." },
+      { "name": "play-hint-text", "value": "0 2px 4px #000", "purpose": "Text shadow for the play hint over terrain." },
+      { "name": "floating-number-text", "value": "0 2px 3px #13232c", "purpose": "Text shadow for floating combat numbers." }
+    ],
+    "motion": [
+      { "name": "button-transition", "value": "background .15s, transform .15s", "purpose": "Brief ordinary-button feedback." },
+      { "name": "button-hover", "value": "translateY(-1px)", "purpose": "Lift enabled ordinary buttons on hover." },
+      { "name": "button-active", "value": "translateY(1px)", "purpose": "Press ordinary buttons on activation." },
+      { "name": "ability-active", "value": "translateY(2px)", "purpose": "Press ability controls on activation." },
+      { "name": "toast-transition", "value": "opacity .2s", "purpose": "Reveal polite status feedback." },
+      { "name": "reduced-motion", "value": "@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0s !important; animation: none !important; } }", "purpose": "Disable CSS transitions and animations when reduced motion is requested." }
+    ],
+    "breakpoints": [
+      { "name": "compact-max-width", "value": "1150px" },
+      { "name": "mobile-max-width", "value": "740px" },
+      { "name": "narrow-max-width", "value": "350px" },
+      { "name": "short-desktop", "value": "(max-height: 550px) and (min-width: 741px)" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Standard Button", "kind": "button", "refersTo": "button-standard",
+      "description": "Secondary expedition action; 44px is a minimum height, not a fixed height.",
+      "html": "<button class=\"ds-standard\" type=\"button\">New expedition</button>",
+      "css": ".ds-standard { min-height:44px; padding:10px 18px; border:1px solid #6b8175; border-radius:5px; background:#203b40; color:var(--ink,#f2efda); font-family:Vazirmatn,Tahoma,sans-serif; font-size:14px; line-height:1.6; font-weight:700; display:inline-flex; gap:9px; align-items:center; justify-content:center; cursor:pointer; transition:background .15s,transform .15s; } .ds-standard:hover { background:#2d4f4f; transform:translateY(-1px); } .ds-standard:active { transform:translateY(1px); } .ds-standard:focus-visible { outline:3px solid var(--amber,#f1c77a); outline-offset:4px; } .ds-standard:disabled { opacity:.48; transform:none; cursor:not-allowed; } @media(prefers-reduced-motion:reduce) { .ds-standard { transition-duration:0s; } }"
+    },
+    {
+      "name": "Primary Button", "kind": "button", "refersTo": "button-primary",
+      "description": "Main expedition or learning action, with the actual dark action ink.",
+      "html": "<button class=\"ds-primary\" type=\"button\">Begin expedition</button>",
+      "css": ".ds-primary { min-height:44px; padding:10px 18px; border:1px solid var(--amber,#f1c77a); border-radius:5px; background:var(--amber,#f1c77a); color:#192930; font-family:Vazirmatn,Tahoma,sans-serif; font-size:14px; line-height:1.6; font-weight:700; display:inline-flex; gap:9px; align-items:center; justify-content:center; cursor:pointer; transition:background .15s,transform .15s; } .ds-primary:hover { background:#ffdb95; transform:translateY(-1px); } .ds-primary:active { transform:translateY(1px); } .ds-primary:focus-visible { outline:3px solid var(--amber,#f1c77a); outline-offset:4px; } .ds-primary:disabled { opacity:.48; transform:none; cursor:not-allowed; } @media(prefers-reduced-motion:reduce) { .ds-primary { transition-duration:0s; } }"
+    },
+    {
+      "name": "Quiet Button", "kind": "button", "refersTo": "button-quiet",
+      "description": "Low-emphasis utility or hint action. The transparent fill remains transparent on hover.",
+      "html": "<button class=\"ds-quiet\" type=\"button\">Hint 0/2</button>",
+      "css": ".ds-quiet { min-height:44px; padding:10px 18px; border:1px solid #5c7573; border-radius:5px; background:transparent; color:var(--ink,#f2efda); font-family:Vazirmatn,Tahoma,sans-serif; font-size:14px; line-height:1.6; font-weight:700; display:inline-flex; gap:9px; align-items:center; justify-content:center; cursor:pointer; transition:background .15s,transform .15s; } .ds-quiet:hover { transform:translateY(-1px); } .ds-quiet:active { transform:translateY(1px); } .ds-quiet:focus-visible { outline:3px solid var(--amber,#f1c77a); outline-offset:4px; } .ds-quiet:disabled { opacity:.48; transform:none; cursor:not-allowed; } @media(prefers-reduced-motion:reduce) { .ds-quiet { transition-duration:0s; } }"
+    },
+    {
+      "name": "Numeric Answer", "kind": "input", "refersTo": "answer-input",
+      "description": "Labeled native decimal entry with a 48px minimum height and left-to-right measurements.",
+      "html": "<label class=\"ds-answer-label\" for=\"ds-answer\">What is the bridge length c?</label><input class=\"ds-answer\" id=\"ds-answer\" type=\"text\" inputmode=\"decimal\" autocomplete=\"off\" placeholder=\"?\" dir=\"ltr\">",
+      "css": ".ds-answer-label { display:block; font-family:Vazirmatn,Tahoma,sans-serif; font-size:13px; line-height:1.6; color:var(--ink,#f2efda); margin:6px 0; cursor:pointer; } .ds-answer { min-height:48px; width:100%; padding:10px 14px; margin-bottom:12px; background:#091a24; color:var(--ink,#f2efda); border:1px solid #6b8f8b; border-radius:4px; font-family:Vazirmatn,Tahoma,sans-serif; font-size:20px; line-height:1.6; caret-color:var(--amber,#f1c77a); } .ds-answer::placeholder { color:#aabeb3; } .ds-answer:focus-visible { outline:3px solid var(--amber,#f1c77a); outline-offset:4px; } .ds-answer:disabled { cursor:not-allowed; }"
+    },
+    {
+      "name": "Current Travel Stop", "kind": "nav", "refersTo": "route-stop",
+      "description": "A native journal travel button; the current route uses an amber border and locked routes are disabled.",
+      "html": "<button class=\"ds-route ds-current\" type=\"button\"><span class=\"ds-route-number\">Home</span><span><strong class=\"ds-route-title\">Home pier</strong><small class=\"ds-route-detail\">Safe crossing</small></span></button>",
+      "css": ".ds-route { display:flex; gap:10px; align-items:center; min-height:58px; padding:9px; border:1px solid #405c5c; border-radius:4px; background:#162d35; color:var(--ink,#f2efda); text-align:start; font-family:Vazirmatn,Tahoma,sans-serif; line-height:1.6; cursor:pointer; } .ds-route.ds-current { border-color:var(--amber,#f1c77a); } .ds-route-number { min-width:28px; color:var(--amber,#f1c77a); font-size:12px; text-align:center; } .ds-route-title { display:block; font-size:12px; } .ds-route-detail { display:block; font-size:10px; color:var(--muted,#b8c8c0); } .ds-route:hover:not(:disabled) { background:#2b4f4a; } .ds-route:active:not(:disabled) { transform:translateY(1px); } .ds-route:focus-visible { outline:3px solid var(--amber,#f1c77a); outline-offset:4px; } .ds-route:disabled { opacity:.45; cursor:not-allowed; }"
+    },
+    {
+      "name": "Pulse Ability", "kind": "button", "refersTo": "ability",
+      "description": "Combat action with a native button and inline action SVG. The runtime adds a countdown overlay during recovery.",
+      "html": "<button class=\"ds-ability\" type=\"button\" aria-disabled=\"false\"><span class=\"ds-ability-icon\"><svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 1v3m0 16v3M1 12h3m16 0h3\"/></svg></span><strong class=\"ds-ability-label\">Pulse</strong><kbd class=\"ds-ability-key\">Q / Space</kbd><span class=\"ds-cooldown\"></span></button>",
+      "css": ".ds-ability { position:relative; width:86px; min-height:88px; padding:8px 4px 5px; border:1px solid #688479; background:#172f38; border-radius:5px; color:var(--ink,#f2efda); font-family:Vazirmatn,Tahoma,sans-serif; font-size:14px; line-height:1.6; cursor:pointer; display:flex; flex-direction:column; align-items:center; justify-content:center; } .ds-ability:hover { background:#294a4d; } .ds-ability:active { transform:translateY(2px); } .ds-ability[aria-disabled=true] { border-color:#536664; } .ds-ability:disabled { cursor:not-allowed; } .ds-ability:focus-visible { outline:3px solid var(--amber,#f1c77a); outline-offset:4px; } .ds-ability-icon { color:var(--teal,#79d7bd); padding-bottom:5px; } .ds-ability-icon svg { display:block; } .ds-ability-label { font-size:10px; white-space:nowrap; } .ds-ability-key { font:inherit; font-size:9px; color:#c5d1c6; } .ds-cooldown { position:absolute; inset:0; pointer-events:none; display:none; align-items:center; justify-content:center; background:rgba(9,22,30,.87); border-radius:4px; font-size:21px; font-variant-numeric:tabular-nums; } .ds-cooldown.ds-active { display:flex; } @media(max-width:1150px) { .ds-ability { width:70px; } } @media(max-width:740px) { .ds-ability { width:57px; min-height:73px; } .ds-ability-label { font-size:9px; } .ds-ability-key { font-size:8px; } .ds-ability-icon svg { width:22px; height:22px; } } @media(max-width:350px) { .ds-ability { width:48px; } } @media(max-height:550px) and (min-width:741px) { .ds-ability { min-height:66px; } }"
+    },
+    {
+      "name": "Protected Task Container", "kind": "card", "refersTo": "dialog",
+      "description": "The dialog material and heading treatment, shown as a container specimen without claiming modal behavior in the preview.",
+      "html": "<section class=\"ds-dialog\"><h2 class=\"ds-dialog-heading\">Take a breath</h2><p class=\"ds-dialog-copy\">Your expedition is saved automatically.</p></section>",
+      "css": ".ds-dialog { background:var(--panel-deep,#0d1e27); color:var(--ink,#f2efda); font-family:Vazirmatn,Tahoma,sans-serif; font-size:14px; line-height:1.6; width:min(480px,100%); max-height:min(90dvh,880px); overflow-y:auto; padding:22px; border:1px solid #668279; border-radius:8px; box-shadow:0 20px 60px #0008; scrollbar-color:#78958a #152c32; scrollbar-width:thin; } .ds-dialog-heading { font-size:22px; margin:0 0 18px; color:var(--amber,#f1c77a); line-height:1.6; } .ds-dialog-copy { color:var(--muted,#b8c8c0); font-size:13px; line-height:1.9; } @media(max-width:740px) { .ds-dialog { padding:16px; max-height:94dvh; } .ds-dialog-heading { font-size:17px; margin-bottom:12px; } }"
+    },
+    {
+      "name": "Known Measurements", "kind": "custom", "refersTo": "known-values",
+      "description": "Compact left-to-right measurement strip used within the protected learning task.",
+      "html": "<div class=\"ds-known-values\" dir=\"ltr\">a = 3 &nbsp; b = 4 &nbsp; c = ?</div>",
+      "css": ".ds-known-values { padding:10px 12px; margin-bottom:14px; background:#203d42; color:var(--teal,#79d7bd); border-radius:4px; font-family:Vazirmatn,Tahoma,sans-serif; font-size:14px; line-height:1.6; font-variant-numeric:tabular-nums; text-align:center; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Surveyor's Expedition Kit",
+    "overview": "The supplied twilight archipelago and pixel characters own the world. Controls resemble a compact expedition kit: readable labels, practical borders and a small set of status colors. The screen remains a game world with controls around its edges.\n\nThe owner selected an educational action adventure and explicitly protected the three characters' artwork. This document records reusable rules extracted from the shipped code. Direct image inspection was unavailable; it does not certify visual fidelity. Sources are `src/ui/hud.css`, `src/ui/hud.ts` and `index.html`; product truth and the approved surface direction remain in `PRODUCT.md` and `.impeccable/surface-briefs/game.md`.",
+    "keyCharacteristics": [
+      "Owner-supplied pixel artwork with practical, compact control clusters.",
+      "Deep ocean surfaces, parchment reading text and amber action emphasis.",
+      "Persian-first typography with engraved English expedition headings.",
+      "Protected learning dialogs and responsive controls around the game world."
+    ],
+    "rules": [
+      { "name": "The Action and Route Rule", "body": "Amber emphasizes action, progression and focus; teal identifies recovered routes, resources and measurement information.", "section": "colors" },
+      { "name": "The Two Scripts Rule", "body": "Use Vazirmatn for UI reading in both languages; reserve Cinzel for the English expedition title and chapter headings, and isolate mathematical expressions left to right inside Persian content.", "section": "typography" },
+      { "name": "The Protected Task Rule", "body": "Learning and settings use a dark backdrop and a bounded dialog; ordinary HUD clusters rely on tonal separation without floating shadows.", "section": "elevation" }
+    ],
+    "dos": [
+      "**Do** preserve the three protected characters' source sheets, packed atlases and portraits byte for byte; retain their pixel rendering.",
+      "**Do** keep mathematical measurements isolated with left-to-right text direction inside the Persian interface.",
+      "**Do** keep the learning workbench free from combat pressure and retain readable feedback.",
+      "**Do** use amber for primary actions, progression and focus, and teal for recovered routes and measurement information.",
+      "**Do** keep assets and fonts local and record their origins in `ASSET_PROVENANCE.md` without rewriting protected artwork metadata.",
+      "**Do** check narrow heights as well as widths, with scrollable title and dialog content."
+    ],
+    "donts": [
+      "**Don't** replace or redraw Ava, Kian or Tara, or treat unavailable direct image inspection as approval to alter their artwork.",
+      "**Don't** replace the supplied archipelago with newly generated imagery or claim visual fidelity from source inspection alone.",
+      "**Don't** use the noninteractive minimap as the only travel interface; preserve the journal's named buttons.",
+      "**Don't** turn task-specific canvas grid colors, the loading fallback font or unused CSS declarations into new global design rules."
+    ]
+  }
+}

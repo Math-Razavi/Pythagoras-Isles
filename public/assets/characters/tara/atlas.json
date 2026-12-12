@@ -1,0 +1,183 @@
+{
+  "frames": {
+    "tara_idle_S": {
+      "x": 2,
+      "y": 2,
+      "w": 23,
+      "h": 48,
+      "ax": 11,
+      "ay": 47
+    },
+    "tara_idle_SE": {
+      "x": 27,
+      "y": 2,
+      "w": 20,
+      "h": 48,
+      "ax": 9,
+      "ay": 47
+    },
+    "tara_idle_E": {
+      "x": 49,
+      "y": 2,
+      "w": 17,
+      "h": 48,
+      "ax": 7,
+      "ay": 47
+    },
+    "tara_idle_NE": {
+      "x": 68,
+      "y": 2,
+      "w": 20,
+      "h": 48,
+      "ax": 9,
+      "ay": 47
+    },
+    "tara_idle_N": {
+      "x": 90,
+      "y": 2,
+      "w": 22,
+      "h": 48,
+      "ax": 10,
+      "ay": 47
+    },
+    "tara_walk0_S": {
+      "x": 114,
+      "y": 2,
+      "w": 23,
+      "h": 48,
+      "ax": 11,
+      "ay": 47
+    },
+    "tara_walk0_SE": {
+      "x": 139,
+      "y": 2,
+      "w": 24,
+      "h": 48,
+      "ax": 11,
+      "ay": 47
+    },
+    "tara_walk0_E": {
+      "x": 165,
+      "y": 2,
+      "w": 22,
+      "h": 48,
+      "ax": 9,
+      "ay": 47
+    },
+    "tara_walk0_NE": {
+      "x": 189,
+      "y": 2,
+      "w": 22,
+      "h": 48,
+      "ax": 10,
+      "ay": 47
+    },
+    "tara_walk0_N": {
+      "x": 213,
+      "y": 2,
+      "w": 23,
+      "h": 48,
+      "ax": 11,
+      "ay": 47
+    },
+    "tara_walk1_S": {
+      "x": 238,
+      "y": 2,
+      "w": 26,
+      "h": 48,
+      "ax": 12,
+      "ay": 47
+    },
+    "tara_walk1_SE": {
+      "x": 266,
+      "y": 2,
+      "w": 28,
+      "h": 48,
+      "ax": 12,
+      "ay": 47
+    },
+    "tara_walk1_E": {
+      "x": 296,
+      "y": 2,
+      "w": 27,
+      "h": 48,
+      "ax": 10,
+      "ay": 47
+    },
+    "tara_walk1_NE": {
+      "x": 325,
+      "y": 2,
+      "w": 27,
+      "h": 48,
+      "ax": 11,
+      "ay": 47
+    },
+    "tara_walk1_N": {
+      "x": 354,
+      "y": 2,
+      "w": 26,
+      "h": 48,
+      "ax": 14,
+      "ay": 47
+    }
+  },
+  "animations": {
+    "idle": {
+      "fps": 4,
+      "loop": true,
+      "dirs": {
+        "S": [
+          "tara_idle_S"
+        ],
+        "SE": [
+          "tara_idle_SE"
+        ],
+        "E": [
+          "tara_idle_E"
+        ],
+        "NE": [
+          "tara_idle_NE"
+        ],
+        "N": [
+          "tara_idle_N"
+        ]
+      }
+    },
+    "walk": {
+      "fps": 8,
+      "loop": true,
+      "dirs": {
+        "S": [
+          "tara_walk0_S",
+          "tara_idle_S",
+          "tara_walk1_S",
+          "tara_idle_S"
+        ],
+        "SE": [
+          "tara_walk0_SE",
+          "tara_idle_SE",
+          "tara_walk1_SE",
+          "tara_idle_SE"
+        ],
+        "E": [
+          "tara_walk0_E",
+          "tara_idle_E",
+          "tara_walk1_E",
+          "tara_idle_E"
+        ],
+        "NE": [
+          "tara_walk0_NE",
+          "tara_idle_NE",
+          "tara_walk1_NE",
+          "tara_idle_NE"
+        ],
+        "N": [
+          "tara_walk0_N",
+          "tara_idle_N",
+          "tara_walk1_N",
+          "tara_idle_N"
+        ]
+      }
+    }
+  }
+}

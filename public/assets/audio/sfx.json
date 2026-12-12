@@ -1,0 +1,43 @@
+{
+  "formats": [
+    "ogg",
+    "wav"
+  ],
+  "sounds": {
+    "stage.open": {
+      "files": [
+        "stage_open"
+      ],
+      "gain": 0.75,
+      "pitchJitter": 0.03
+    },
+    "bridge.ok": {
+      "files": [
+        "stage_open"
+      ],
+      "gain": 0.85,
+      "pitchJitter": 0.02
+    },
+    "bridge.locked": {
+      "files": [
+        "bridge_locked"
+      ],
+      "gain": 0.9,
+      "pitchJitter": 0.02
+    },
+    "bridge.fail": {
+      "files": [
+        "bridge_fail"
+      ],
+      "gain": 0.85,
+      "pitchJitter": 0.03
+    },
+    "beacon.lit": {
+      "files": [
+        "beacon_lit"
+      ],
+      "gain": 0.95,
+      "pitchJitter": 0.0
+    }
+  }
+}

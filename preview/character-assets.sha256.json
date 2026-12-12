@@ -1,0 +1,62 @@
+[
+  {
+    "path": "public/assets/characters/ava/atlas.json",
+    "sha256": "fa2a1f7d38b5271821e5435688c23d1b5527a40099d77c90dbad45c37b76a5e2"
+  },
+  {
+    "path": "public/assets/characters/ava/atlas.png",
+    "sha256": "1e94dc4af4606e4092bdc8c84eeda666837255827f69cf1cf2810523c0ad0fc2"
+  },
+  {
+    "path": "public/assets/characters/ava/atlas_e.png",
+    "sha256": "a3f21739a2a7a569b33ac8334ec6793c35d74e97928507eea194124f8d4e47fe"
+  },
+  {
+    "path": "public/assets/characters/ava/atlas_n.png",
+    "sha256": "e11a4fde0d28316424db7be497d339307c71e0aa8fff17cbf3a9f4c770c194b4"
+  },
+  {
+    "path": "public/assets/characters/ava/portrait.png",
+    "sha256": "d8efe33fc19a47f03d55050219f766b1bf3199cf20b45cfeceb0e244bc11b94e"
+  },
+  {
+    "path": "public/assets/characters/kian/atlas.json",
+    "sha256": "f8d8ead6fdc2d1bd3eaa1699bba5b36057cb9dce6b515d68da0fec4f2ba86e23"
+  },
+  {
+    "path": "public/assets/characters/kian/atlas.png",
+    "sha256": "b10bf6f92ee634e28a4dd6df6a13f56f908e58e7f3fba28bc9c9b37c074fa1c0"
+  },
+  {
+    "path": "public/assets/characters/kian/atlas_e.png",
+    "sha256": "0e6dd953f8e0cc633219d1677bbc160df2ce28795035497854e4753e96f591ea"
+  },
+  {
+    "path": "public/assets/characters/kian/atlas_n.png",
+    "sha256": "176a2e9cba02bd37b76751c2f1eed963895cfdadf31e2a7f3546a58118490e95"
+  },
+  {
+    "path": "public/assets/characters/kian/portrait.png",
+    "sha256": "f42957af0ead8fcb8d8dfe735987691bf23026910e42d76a5cb2ff55bb73e8bd"
+  },
+  {
+    "path": "public/assets/characters/tara/atlas.json",
+    "sha256": "bf809a700be7fe32add9b23e0e16aa8f31f8f12213a748ac401aa19a19b974b1"
+  },
+  {
+    "path": "public/assets/characters/tara/atlas.png",
+    "sha256": "6f117032dba3c1fcac9d0e9e877945a9effe5a5b156c5ef549ddffea75f3096b"
+  },
+  {
+    "path": "public/assets/characters/tara/atlas_e.png",
+    "sha256": "60143ae6176384ee44b2726a9c6aefea4defbb0962d75afcee5cca88db2cf52a"
+  },
+  {
+    "path": "public/assets/characters/tara/atlas_n.png",
+    "sha256": "765adf851ccc9ecf1852148bef4c781ee5ddd1207b510cd1f852da0a2ff4df19"
+  },
+  {
+    "path": "public/assets/characters/tara/portrait.png",
+    "sha256": "a776da60d71c55e1c3d15671e1fb0838e4ef65724ab030aeba4974d840a1f042"
+  }
+]

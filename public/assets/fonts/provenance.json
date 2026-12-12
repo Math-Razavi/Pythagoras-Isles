@@ -1,0 +1,30 @@
+{
+  "origin": "Google Fonts, SIL Open Font License; distributed locally with license files",
+  "files": [
+    {
+      "name": "vazirmatn.woff2",
+      "bytes": 46308,
+      "source": "https://fonts.gstatic.com/s/vazirmatn/v16/Dxxo8j6PP2D_kU2muijlGMWWMmk.woff2"
+    },
+    {
+      "name": "vazirmatn-latin.woff2",
+      "bytes": 34524,
+      "source": "https://fonts.gstatic.com/s/vazirmatn/v16/Dxxo8j6PP2D_kU2muijlHcWW.woff2"
+    },
+    {
+      "name": "cinzel.woff2",
+      "bytes": 25904,
+      "source": "https://fonts.gstatic.com/s/cinzel/v26/8vIJ7ww63mVu7gt79mT7.woff2"
+    },
+    {
+      "name": "Vazirmatn-OFL.txt",
+      "bytes": 4391,
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/vazirmatn/OFL.txt"
+    },
+    {
+      "name": "Cinzel-OFL.txt",
+      "bytes": 4383,
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/cinzel/OFL.txt"
+    }
+  ]
+}

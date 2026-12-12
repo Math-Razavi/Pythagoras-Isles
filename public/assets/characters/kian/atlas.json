@@ -1,0 +1,183 @@
+{
+  "frames": {
+    "kian_idle_S": {
+      "x": 2,
+      "y": 2,
+      "w": 30,
+      "h": 48,
+      "ax": 16,
+      "ay": 47
+    },
+    "kian_idle_SE": {
+      "x": 34,
+      "y": 2,
+      "w": 35,
+      "h": 48,
+      "ax": 16,
+      "ay": 47
+    },
+    "kian_idle_E": {
+      "x": 71,
+      "y": 2,
+      "w": 30,
+      "h": 48,
+      "ax": 14,
+      "ay": 47
+    },
+    "kian_idle_NE": {
+      "x": 103,
+      "y": 2,
+      "w": 32,
+      "h": 48,
+      "ax": 14,
+      "ay": 47
+    },
+    "kian_idle_N": {
+      "x": 137,
+      "y": 2,
+      "w": 29,
+      "h": 48,
+      "ax": 13,
+      "ay": 47
+    },
+    "kian_walk0_S": {
+      "x": 168,
+      "y": 2,
+      "w": 28,
+      "h": 48,
+      "ax": 15,
+      "ay": 47
+    },
+    "kian_walk0_SE": {
+      "x": 198,
+      "y": 2,
+      "w": 35,
+      "h": 48,
+      "ax": 17,
+      "ay": 47
+    },
+    "kian_walk0_E": {
+      "x": 235,
+      "y": 2,
+      "w": 32,
+      "h": 48,
+      "ax": 14,
+      "ay": 47
+    },
+    "kian_walk0_NE": {
+      "x": 269,
+      "y": 2,
+      "w": 31,
+      "h": 48,
+      "ax": 13,
+      "ay": 47
+    },
+    "kian_walk0_N": {
+      "x": 302,
+      "y": 2,
+      "w": 28,
+      "h": 48,
+      "ax": 12,
+      "ay": 47
+    },
+    "kian_walk1_S": {
+      "x": 332,
+      "y": 2,
+      "w": 30,
+      "h": 48,
+      "ax": 12,
+      "ay": 47
+    },
+    "kian_walk1_SE": {
+      "x": 364,
+      "y": 2,
+      "w": 37,
+      "h": 48,
+      "ax": 16,
+      "ay": 47
+    },
+    "kian_walk1_E": {
+      "x": 403,
+      "y": 2,
+      "w": 35,
+      "h": 48,
+      "ax": 15,
+      "ay": 47
+    },
+    "kian_walk1_NE": {
+      "x": 440,
+      "y": 2,
+      "w": 33,
+      "h": 48,
+      "ax": 13,
+      "ay": 47
+    },
+    "kian_walk1_N": {
+      "x": 475,
+      "y": 2,
+      "w": 27,
+      "h": 48,
+      "ax": 12,
+      "ay": 47
+    }
+  },
+  "animations": {
+    "idle": {
+      "fps": 4,
+      "loop": true,
+      "dirs": {
+        "S": [
+          "kian_idle_S"
+        ],
+        "SE": [
+          "kian_idle_SE"
+        ],
+        "E": [
+          "kian_idle_E"
+        ],
+        "NE": [
+          "kian_idle_NE"
+        ],
+        "N": [
+          "kian_idle_N"
+        ]
+      }
+    },
+    "walk": {
+      "fps": 8,
+      "loop": true,
+      "dirs": {
+        "S": [
+          "kian_walk0_S",
+          "kian_idle_S",
+          "kian_walk1_S",
+          "kian_idle_S"
+        ],
+        "SE": [
+          "kian_walk0_SE",
+          "kian_idle_SE",
+          "kian_walk1_SE",
+          "kian_idle_SE"
+        ],
+        "E": [
+          "kian_walk0_E",
+          "kian_idle_E",
+          "kian_walk1_E",
+          "kian_idle_E"
+        ],
+        "NE": [
+          "kian_walk0_NE",
+          "kian_idle_NE",
+          "kian_walk1_NE",
+          "kian_idle_NE"
+        ],
+        "N": [
+          "kian_walk0_N",
+          "kian_idle_N",
+          "kian_walk1_N",
+          "kian_idle_N"
+        ]
+      }
+    }
+  }
+}

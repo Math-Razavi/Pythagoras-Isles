@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"/>
+<title>Pythagoras Isles — Asset & Sound Inspector</title>
+<style>
+  body { margin:0; padding:20px; background:#09131e; color:#e6f2fa; font:14px/1.5 Tahoma, system-ui, sans-serif; }
+  h1, h2 { color:#ffd166; margin:16px 0 8px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:14px; }
+  .card { background:#102235; border:1px solid #2e5d7b; border-radius:8px; padding:12px; }
+  img.px { image-rendering:pixelated; background:#071019; border:1px solid #244a63; max-width:100%; }
+  audio { width:100%; margin-top:8px; }
+</style>
+</head>
+<body>
+  <h1>صفحهٔ بازبینی و جایگزینی آسان دارایی‌های «مجمع‌الجزایر فیثاغورس»</h1>
+  <p>برای جایگزینی هر شخصیت یا شیء، کافی است فایل خام جدید را در <code>art-src/raw/</code> قرار دهید و دستور <code>python tools/pipeline/build_assets.py --only &lt;name&gt;</code> را اجرا کنید.</p>
+  <h2>شخصیت‌های قابل انتخاب (۴۸px پیکسلی + نرمال + امیسیو)</h2>
+  <div class="grid">
+    <div class="card"><b>Ava (آوا)</b><br/><img class="px" src="../public/assets/characters/ava/portrait.png" width="96"/><br/><img class="px" src="../public/assets/characters/ava/atlas.png"/><br/><img class="px" src="../public/assets/characters/ava/atlas_n.png"/><br/><img class="px" src="../public/assets/characters/ava/atlas_e.png"/></div>
+    <div class="card"><b>Kian (کیان)</b><br/><img class="px" src="../public/assets/characters/kian/portrait.png" width="96"/><br/><img class="px" src="../public/assets/characters/kian/atlas.png"/><br/><img class="px" src="../public/assets/characters/kian/atlas_n.png"/><br/><img class="px" src="../public/assets/characters/kian/atlas_e.png"/></div>
+    <div class="card"><b>Tara (تارا)</b><br/><img class="px" src="../public/assets/characters/tara/portrait.png" width="96"/><br/><img class="px" src="../public/assets/characters/tara/atlas.png"/><br/><img class="px" src="../public/assets/characters/tara/atlas_n.png"/><br/><img class="px" src="../public/assets/characters/tara/atlas_e.png"/></div>
+  </div>
+  <h2>اشیا و پهپاد (Props &amp; Drone)</h2>
+  <div class="grid">
+    <div class="card"><b>Props Albedo / Normal / Emissive</b><br/><img class="px" src="../public/assets/props/atlas.png"/><br/><img class="px" src="../public/assets/props/atlas_n.png"/><br/><img class="px" src="../public/assets/props/atlas_e.png"/></div>
+    <div class="card"><b>جزیره‌ها، پل و اسکله (Map Tiles)</b><br/><img class="px" src="../public/assets/map/atlas.png"/><br/><img class="px" src="../public/assets/map/atlas_n.png"/></div>
+    <div class="card"><b>آیکون‌های HUD و صفحه عنوان</b><br/>
+      <img class="px" src="../public/assets/hud/icon_compass.png" width="64"/>
+      <img class="px" src="../public/assets/hud/icon_bridge.png" width="64"/>
+      <img class="px" src="../public/assets/hud/icon_beacon.png" width="64"/>
+      <img class="px" src="../public/assets/hud/icon_scroll.png" width="64"/><br/>
+      <img class="px" src="../public/assets/title_bg.png" style="margin-top:8px;"/>
+    </div>
+  </div>
+  <h2>افکت‌های صوتی استخراج‌شده از طیف‌نگار Gemini Neon</h2>
+  <div class="grid">
+    <div class="card"><b>stage_open</b><audio controls src="../public/assets/audio/stage_open.wav"></audio></div>
+    <div class="card"><b>bridge_locked</b><audio controls src="../public/assets/audio/bridge_locked.wav"></audio></div>
+    <div class="card"><b>bridge_fail</b><audio controls src="../public/assets/audio/bridge_fail.wav"></audio></div>
+    <div class="card"><b>beacon_lit</b><audio controls src="../public/assets/audio/beacon_lit.wav"></audio></div>
+  </div>
+</body>
+</html>
